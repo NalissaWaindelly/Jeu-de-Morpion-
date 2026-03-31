@@ -91,4 +91,4 @@ df = pd.DataFrame(all_data, columns=cols)
 # Sauvegarde
 df.to_csv("ressources/dataset.csv", index=False)
 
-print("✅ Dataset généré avec succès !")
+print("Dataset généré avec succès !")
