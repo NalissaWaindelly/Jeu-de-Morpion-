@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morpion IA</title>
+
+<link rel="stylesheet" href="morpions.css">
+
+<style>
+#modeMessage {
+  margin-top: 10px;
+  font-weight: bold;
+  background: #f0f0f0;
+  padding: 8px;
+  border-radius: 8px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Jeu de Morpion avec IA</h1>
+
+<select id="mode">
+  <option value="human">Humain vs Humain</option>
+  <option value="ml">Humain vs IA </option>
+  <option value="hybrid">Hybride</option>
+</select>
+
+<!-- MESSAGE MODE -->
+<div id="modeMessage"></div>
+
+<div id="status">Tour du joueur X</div>
+
+<div id="game"></div>
+
+<button onclick="resetGame()"> Recommencer</button>
+
+<script src="app_copy.js"></script>
+
+</body>
+</html>
+
